@@ -1,0 +1,41 @@
+{
+  "api": {
+    "base_url": "https://api.deepseek.com",
+    "endpoint": "/chat/completions",
+    "proxy_url": "http://127.0.0.1:8080",
+    "model": "deepseek-v4-flash",
+    "stream": true,
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 200,
+    "timeout_seconds": 180,
+    "system_prompt": "Answer in English using one plain paragraph of approximately 100 to 150 words. Do not use headings, bullet lists, tables, or code."
+  },
+  "experiment": {
+    "repetitions_per_prompt": 1,
+    "random_seed": 20250811,
+    "delay_between_requests_seconds": 1.0,
+    "store_response_text": false
+  },
+  "capture": {
+    "enabled": true,
+    "interface": "\\Device\\NPF_Loopback",
+    "capture_filter": "tcp port 8080",
+    "start_delay_seconds": 0.7,
+    "stop_delay_seconds": 0.7,
+    "wireshark_directory": "C:\\Program Files\\Wireshark",
+    "server_port": 8080,
+    "target_hostname": "api.deepseek.com"
+  },
+  "features": {
+    "sequence_length_percentile": 95
+  },
+  "classifier": {
+    "type": "random_forest",
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 20250811
+  }
+}

@@ -1,0 +1,28 @@
+# Local credentials and machine-specific overrides
+.env*
+!.env.example
+config.local*.json
+
+# Python environments, caches, and packaging output
+.venv/
+.matplotlib/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Private collection artifacts
+data/raw/
+data/pilot/
+*.pcap
+*.pcapng
+
+# Regenerable opaque model artifacts
+models/
+*.joblib
+
+# OS/editor files
+.DS_Store
+Thumbs.db

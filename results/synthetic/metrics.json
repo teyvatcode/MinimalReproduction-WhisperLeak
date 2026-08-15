@@ -1,0 +1,100 @@
+{
+    "metadata_path":  "data/processed/synthetic_metadata.jsonl",
+    "source":  [
+                   "synthetic"
+               ],
+    "sample_counts":  {
+                          "train":  160,
+                          "validation":  40,
+                          "test":  40
+                      },
+    "unique_prompt_counts":  {
+                                 "train":  40,
+                                 "validation":  10,
+                                 "test":  10
+                             },
+    "positive_class":  1,
+    "positive_topic":  [
+                           "gardening"
+                       ],
+    "test_positive_prevalence":  0.5,
+    "sequence_lengths_fitted_on_train":  {
+                                             "size":  63,
+                                             "timing":  63
+                                         },
+    "feature_sets":  {
+                         "size":  {
+                                      "threshold_selected_on_validation":  0.49999999999999994,
+                                      "accuracy":  1.0,
+                                      "precision":  1.0,
+                                      "recall":  1.0,
+                                      "auprc":  1.0000000000000002,
+                                      "confusion_matrix":  [
+                                                               [
+                                                                   20,
+                                                                   0
+                                                               ],
+                                                               [
+                                                                   0,
+                                                                   20
+                                                               ]
+                                                           ],
+                                      "feature_count":  63
+                                  },
+                         "timing":  {
+                                        "threshold_selected_on_validation":  0.49999999999999994,
+                                        "accuracy":  1.0,
+                                        "precision":  1.0,
+                                        "recall":  1.0,
+                                        "auprc":  1.0,
+                                        "confusion_matrix":  [
+                                                                 [
+                                                                     20,
+                                                                     0
+                                                                 ],
+                                                                 [
+                                                                     0,
+                                                                     20
+                                                                 ]
+                                                             ],
+                                        "feature_count":  63
+                                    },
+                         "both":  {
+                                      "threshold_selected_on_validation":  0.49999999999999994,
+                                      "accuracy":  1.0,
+                                      "precision":  1.0,
+                                      "recall":  1.0,
+                                      "auprc":  1.0,
+                                      "confusion_matrix":  [
+                                                               [
+                                                                   20,
+                                                                   0
+                                                               ],
+                                                               [
+                                                                   0,
+                                                                   20
+                                                               ]
+                                                           ],
+                                      "feature_count":  126
+                                  },
+                         "summary":  {
+                                         "threshold_selected_on_validation":  0.49999999999999994,
+                                         "accuracy":  1.0,
+                                         "precision":  1.0,
+                                         "recall":  1.0,
+                                         "auprc":  1.0,
+                                         "confusion_matrix":  [
+                                                                  [
+                                                                      20,
+                                                                      0
+                                                                  ],
+                                                                  [
+                                                                      0,
+                                                                      20
+                                                                  ]
+                                                              ],
+                                         "feature_count":  19
+                                     }
+                     },
+    "label_permutation_sanity_check_auprc":  0.40401358336114274
+}

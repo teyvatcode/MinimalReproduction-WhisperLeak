@@ -1,0 +1,164 @@
+{
+    "metadata_path":  "data/processed/sse_metadata.jsonl",
+    "source":  [
+                   "sse_event"
+               ],
+    "sample_counts":  {
+                          "train":  40,
+                          "validation":  10,
+                          "test":  10
+                      },
+    "unique_prompt_counts":  {
+                                 "train":  40,
+                                 "validation":  10,
+                                 "test":  10
+                             },
+    "positive_class":  1,
+    "positive_topic":  [
+                           "gardening"
+                       ],
+    "test_positive_prevalence":  0.5,
+    "sequence_lengths_fitted_on_train":  {
+                                             "size":  202,
+                                             "timing":  202
+                                         },
+    "feature_sets":  {
+                         "size":  {
+                                      "primary_threshold":  0.5,
+                                      "accuracy":  0.6,
+                                      "precision":  0.6,
+                                      "recall":  0.6,
+                                      "auprc":  0.6833333333333333,
+                                      "confusion_matrix":  [
+                                                               [
+                                                                   3,
+                                                                   2
+                                                               ],
+                                                               [
+                                                                   2,
+                                                                   3
+                                                               ]
+                                                           ],
+                                      "validation_selected_threshold":  0.30999999999999994,
+                                      "validation_threshold_metrics":  {
+                                                                           "accuracy":  0.5,
+                                                                           "precision":  0.5,
+                                                                           "recall":  1.0,
+                                                                           "confusion_matrix":  [
+                                                                                                    [
+                                                                                                        0,
+                                                                                                        5
+                                                                                                    ],
+                                                                                                    [
+                                                                                                        0,
+                                                                                                        5
+                                                                                                    ]
+                                                                                                ]
+                                                                       },
+                                      "feature_count":  202
+                                  },
+                         "timing":  {
+                                        "primary_threshold":  0.5,
+                                        "accuracy":  0.5,
+                                        "precision":  0.5,
+                                        "recall":  0.4,
+                                        "auprc":  0.7253968253968255,
+                                        "confusion_matrix":  [
+                                                                 [
+                                                                     3,
+                                                                     2
+                                                                 ],
+                                                                 [
+                                                                     3,
+                                                                     2
+                                                                 ]
+                                                             ],
+                                        "validation_selected_threshold":  0.3,
+                                        "validation_threshold_metrics":  {
+                                                                             "accuracy":  0.6,
+                                                                             "precision":  0.5555555555555556,
+                                                                             "recall":  1.0,
+                                                                             "confusion_matrix":  [
+                                                                                                      [
+                                                                                                          1,
+                                                                                                          4
+                                                                                                      ],
+                                                                                                      [
+                                                                                                          0,
+                                                                                                          5
+                                                                                                      ]
+                                                                                                  ]
+                                                                         },
+                                        "feature_count":  202
+                                    },
+                         "both":  {
+                                      "primary_threshold":  0.5,
+                                      "accuracy":  0.7,
+                                      "precision":  0.75,
+                                      "recall":  0.6,
+                                      "auprc":  0.7753968253968253,
+                                      "confusion_matrix":  [
+                                                               [
+                                                                   4,
+                                                                   1
+                                                               ],
+                                                               [
+                                                                   2,
+                                                                   3
+                                                               ]
+                                                           ],
+                                      "validation_selected_threshold":  0.26999999999999996,
+                                      "validation_threshold_metrics":  {
+                                                                           "accuracy":  0.5,
+                                                                           "precision":  0.5,
+                                                                           "recall":  1.0,
+                                                                           "confusion_matrix":  [
+                                                                                                    [
+                                                                                                        0,
+                                                                                                        5
+                                                                                                    ],
+                                                                                                    [
+                                                                                                        0,
+                                                                                                        5
+                                                                                                    ]
+                                                                                                ]
+                                                                       },
+                                      "feature_count":  404
+                                  },
+                         "summary":  {
+                                         "primary_threshold":  0.5,
+                                         "accuracy":  0.7,
+                                         "precision":  0.75,
+                                         "recall":  0.6,
+                                         "auprc":  0.7892857142857141,
+                                         "confusion_matrix":  [
+                                                                  [
+                                                                      4,
+                                                                      1
+                                                                  ],
+                                                                  [
+                                                                      2,
+                                                                      3
+                                                                  ]
+                                                              ],
+                                         "validation_selected_threshold":  0.18,
+                                         "validation_threshold_metrics":  {
+                                                                              "accuracy":  0.6,
+                                                                              "precision":  0.5555555555555556,
+                                                                              "recall":  1.0,
+                                                                              "confusion_matrix":  [
+                                                                                                       [
+                                                                                                           1,
+                                                                                                           4
+                                                                                                       ],
+                                                                                                       [
+                                                                                                           0,
+                                                                                                           5
+                                                                                                       ]
+                                                                                                   ]
+                                                                          },
+                                         "feature_count":  19
+                                     }
+                     },
+    "label_permutation_sanity_check_auprc":  0.4023809523809524
+}

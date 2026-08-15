@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite both this software and the original Whisper Leak paper."
+title: "Whisper Leak Minimal Reproduction"
+version: 0.1.0
+date-released: "2026-08-15"
+authors:
+  - name: "Whisper Leak Minimal Reproduction contributors"
+license: MIT
+abstract: "An independent educational reproduction of topic-related metadata leakage in streaming LLM traffic using one model, two topics, TLS record sizes, inter-arrival timing, and simple classifiers."
+keywords:
+  - large language models
+  - side channel
+  - traffic analysis
+  - TLS metadata
+  - reproducible research
+references:
+  - type: article
+    title: "Whisper Leak: a side-channel attack on Large Language Models"
+    authors:
+      - family-names: McDonald
+        given-names: Geoff
+      - family-names: Bar Or
+        given-names: Jonathan
+    year: 2025
+    doi: 10.48550/arXiv.2511.03675
+    url: "https://arxiv.org/abs/2511.03675"
